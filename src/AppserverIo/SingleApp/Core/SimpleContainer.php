@@ -21,7 +21,7 @@
 namespace AppserverIo\SingleApp\Core;
 
 use AppserverIo\Appserver\Core\GenericContainer;
-use AppserverIo\Appserver\Core\Api\Node\ParamNode;
+use AppserverIo\Description\Api\Node\ParamNode;
 use AppserverIo\Appserver\Core\Api\Node\ServerNodeInterface;
 
 /**
@@ -43,7 +43,7 @@ class SimpleContainer extends GenericContainer
      *
      * @return \AppserverIo\Appserver\Core\ServerNodeConfiguration The server node configuration
      */
-    protected function getServerNodeConfiguration(ServerNodeInterface $serverNode)
+    public function getServerNodeConfiguration(ServerNodeInterface $serverNode)
     {
 
         // override the document root
