@@ -10,7 +10,8 @@
 		"framework",
 		"multithreading"
 	],
-	"authors" : [{
+	"authors" : [
+		{
 			"name" : "Tim Wagner",
 			"email" : "tw@appserver.io",
 			"homepage" : "http://www.appserver.io",
@@ -18,11 +19,7 @@
 		}
 	],
 	"require" : {
-		"php" : ">=5.4.0"
-	},
-	"require-dev" : {
-		"appserver-io/build" : "~1.0",
-		"appserver-io/appserver" : "~1.0"
+		"php" : ">=8.2"
 	},
 	"autoload" : {
 		"psr-0" : {

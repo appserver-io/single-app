@@ -23,7 +23,7 @@ namespace AppserverIo\SingleApp\Core\Api;
 use AppserverIo\Properties\PropertiesInterface;
 use AppserverIo\Appserver\Core\Api\DeploymentService;
 use AppserverIo\Appserver\Core\Utilities\SystemPropertyKeys;
-use AppserverIo\Appserver\Core\Interfaces\ContainerInterface;
+use AppserverIo\Psr\ApplicationServer\ContainerInterface;
 
 /**
  * A service providing functionality for a single app deployment.
@@ -89,7 +89,7 @@ class SimpleDeploymentService extends DeploymentService
     /**
      * Initializes the available application contexts and returns them.
      *
-     * @param \AppserverIo\Appserver\Core\Interfaces\ContainerInterface $container The container we want to add the applications to
+     * @param \AppserverIo\Psr\ApplicationServer\ContainerInterface $container The container we want to add the applications to
      *
      * @return array The array with the application contexts
      */

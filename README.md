@@ -3,9 +3,7 @@
 [![Latest Stable Version](https://img.shields.io/packagist/v/appserver-io/single-app.svg?style=flat-square)](https://packagist.org/packages/appserver-io/single-app) 
  [![Total Downloads](https://img.shields.io/packagist/dt/appserver-io/single-app.svg?style=flat-square)](https://packagist.org/packages/appserver-io/single-app)
  [![License](https://img.shields.io/packagist/l/appserver-io/single-app.svg?style=flat-square)](https://packagist.org/packages/appserver-io/single-app)
- [![Build Status](https://img.shields.io/travis/appserver-io/single-app/master.svg?style=flat-square)](http://travis-ci.org/appserver-io/single-app)
- [![Scrutinizer Code Quality](https://img.shields.io/scrutinizer/g/appserver-io/single-app/master.svg?style=flat-square)](https://scrutinizer-ci.com/g/appserver-io/single-app/?branch=master)
- [![Code Coverage](https://img.shields.io/scrutinizer/coverage/g/appserver-io/single-app/master.svg?style=flat-square)](https://scrutinizer-ci.com/g/appserver-io/single-app/?branch=master)
+ [![Tests](https://github.com/appserver-io/single-app/actions/workflows/tests.yml/badge.svg)](https://github.com/appserver-io/single-app/actions/workflows/tests.yml)
 
 ## Introduction
 
